@@ -14,25 +14,25 @@ class Archpub < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/HengYangDS/architecture-publisher/releases/download/v0.25.0/archpub-0.25.0-macos-arm64.tar.gz"
-      sha256 "7bf7c8343b061ddf2ea968502b343d54095740fe9041250f961c545dc8b1b3a6"
+      url "https://github.com/HengYangDS/architecture-publisher/releases/download/v0.26.0/archpub-0.26.0-macos-arm64.tar.gz"
+      sha256 "a6d522cb61565abac3859e45f6a682ee9101e0e463b30dc43fbdbf92636d4e0c"
     end
     on_intel do
       # A formula must name a URL on every platform to load at all, so an
       # Intel Mac names the ARM64 archive that the requirement above refuses.
-      url "https://github.com/HengYangDS/architecture-publisher/releases/download/v0.25.0/archpub-0.25.0-macos-arm64.tar.gz"
-      sha256 "7bf7c8343b061ddf2ea968502b343d54095740fe9041250f961c545dc8b1b3a6"
+      url "https://github.com/HengYangDS/architecture-publisher/releases/download/v0.26.0/archpub-0.26.0-macos-arm64.tar.gz"
+      sha256 "a6d522cb61565abac3859e45f6a682ee9101e0e463b30dc43fbdbf92636d4e0c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/HengYangDS/architecture-publisher/releases/download/v0.25.0/archpub-0.25.0-linux-arm64.tar.gz"
-      sha256 "1635794042c043add05d9561572894ece89b41020f2cf02f553319a6ac15fb1a"
+      url "https://github.com/HengYangDS/architecture-publisher/releases/download/v0.26.0/archpub-0.26.0-linux-arm64.tar.gz"
+      sha256 "ab66f8308dce78429ec90e9683db6e1e964b8dc4c5ea7f3a17037a904527839f"
     end
     on_intel do
-      url "https://github.com/HengYangDS/architecture-publisher/releases/download/v0.25.0/archpub-0.25.0-linux-x64.tar.gz"
-      sha256 "d35fb6f09174dd5db197ceb9bac7afd21f0a333feba1f591a8ac2da2d5686d61"
+      url "https://github.com/HengYangDS/architecture-publisher/releases/download/v0.26.0/archpub-0.26.0-linux-x64.tar.gz"
+      sha256 "17cda196b81ffb079b05bcd39c4ee0aac4c3c8596fc2de41a9221ef6f932ffd8"
     end
   end
 
