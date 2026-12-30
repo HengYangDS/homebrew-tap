@@ -14,19 +14,19 @@ class OpenaiResponsesProxyRust < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.2/openai-responses-proxy-rust-0.3.2-macos-arm64.tar.gz"
-      sha256 "f387905c971c223f963355fcf415138fcc15db60d240743f7b1d3fab1f453a81"
+      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.3/openai-responses-proxy-rust-0.3.3-macos-arm64.tar.gz"
+      sha256 "ada5bdc65b747696c82dd670d09ca9d09efa8f562c277ad87833b43494b8797c"
     end
     on_intel do
       # A formula must name a URL on every platform to load at all, so an
       # Intel Mac names the ARM64 archive that the requirement above refuses.
-      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.2/openai-responses-proxy-rust-0.3.2-macos-arm64.tar.gz"
-      sha256 "f387905c971c223f963355fcf415138fcc15db60d240743f7b1d3fab1f453a81"
+      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.3/openai-responses-proxy-rust-0.3.3-macos-arm64.tar.gz"
+      sha256 "ada5bdc65b747696c82dd670d09ca9d09efa8f562c277ad87833b43494b8797c"
     end
 
     resource "manifest" do
-      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.2/openai-responses-proxy-rust-macos-arm64.manifest.json"
-      sha256 "98821217733376ecf7fe2bcfc3c6c9f6036dcfcce4a614b3e242e3fd6c292398"
+      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.3/openai-responses-proxy-rust-macos-arm64.manifest.json"
+      sha256 "b2245c5590a6bf7aa5ede589fdedd8359a4eec4aa63351f6c87bd78688d84a59"
     end
   end
 
@@ -35,35 +35,35 @@ class OpenaiResponsesProxyRust < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.2/openai-responses-proxy-rust-0.3.2-linux-x86_64.tar.gz"
-      sha256 "6a397a9b65dc13c95617414a3f967adc62d41b6328572ad2966aad6c0aac4cf1"
+      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.3/openai-responses-proxy-rust-0.3.3-linux-x86_64.tar.gz"
+      sha256 "475641d08afa831081260140ce169cda6c54d6946c2d123bfb153f65173cb4b0"
     end
     on_arm do
       # A formula must name a URL on every platform to load at all, so an
       # ARM64 Linux host names the x86-64 archive that the requirement above
       # refuses.
-      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.2/openai-responses-proxy-rust-0.3.2-linux-x86_64.tar.gz"
-      sha256 "6a397a9b65dc13c95617414a3f967adc62d41b6328572ad2966aad6c0aac4cf1"
+      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.3/openai-responses-proxy-rust-0.3.3-linux-x86_64.tar.gz"
+      sha256 "475641d08afa831081260140ce169cda6c54d6946c2d123bfb153f65173cb4b0"
     end
 
     resource "manifest" do
-      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.2/openai-responses-proxy-rust-linux-x86_64.manifest.json"
-      sha256 "df678772ac3e1f725b31d015c4b3247430c38befc3a74a90a17a237e85a0e390"
+      url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.3/openai-responses-proxy-rust-linux-x86_64.manifest.json"
+      sha256 "39ecf61fadff3fdb0a279f6d8d09b8be9f340e78312119751e5e6c9ddb0160b2"
     end
   end
 
   resource "checksums" do
-    url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.2/SHA256SUMS"
-    sha256 "a1d80b67bb13c9182601099e7a0c12c7b3a12aec96c2d9bb3068e22e702ca03c"
+    url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.3/SHA256SUMS"
+    sha256 "bffe0a70877fa045583d63cf2f3406e0bd5e29a3bf708f2b6ac12a8295455eeb"
   end
 
   resource "signature" do
-    url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.2/SHA256SUMS.sig"
-    sha256 "cfb62a3e5d73f69aac11115d9fadb964cf37683e94c3eb2f42e024276a9f9f39"
+    url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.3/SHA256SUMS.sig"
+    sha256 "f7c0c2d845eb2ca3242c68d7c28ae0d8b4746ba802f9497eb16d9d84051425d7"
   end
 
   resource "trust-anchor" do
-    url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.2/allowed-signers"
+    url "https://github.com/HengYangDS/openai-responses-proxy-rust/releases/download/v0.3.3/allowed-signers"
     sha256 "65f620aad5fd69f6d48498034fca446eb46b2827b3349ed80db24a1ef75d2758"
   end
 
